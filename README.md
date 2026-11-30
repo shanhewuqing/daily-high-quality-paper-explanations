@@ -1,2 +1,10 @@
 # daily-high-quality-paper-explanations
 每日优质论文讲解（5000字），覆盖各个领域。MD文件与出版级PDF。
+
+## 论文列表
+
+- [2026-12-01] 福克空间共聚焦量子显微术实现500光子量子增强传感 (Nature 2026) - [MD](./2026-12-01-Quantum-Confocal-Fock-Space.md)
+- [2026-11-27] Attention Is All You Need
+- [2026-11-26] EcoVAE
+- [2026-11-25] AlphaFold3
+- [2026-11-21] AML evolutionary dynamics
