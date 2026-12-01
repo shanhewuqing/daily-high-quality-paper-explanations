@@ -3,6 +3,7 @@
 
 ## 论文列表
 
+- [2026-12-02] The AI Scientist——端到端自动化AI研究的里程碑 (Nature 2026) - [MD](./2026-12-02-AI-Scientist.md)
 - [2026-12-01] 福克空间共聚焦量子显微术实现500光子量子增强传感 (Nature 2026) - [MD](./2026-12-01-Quantum-Confocal-Fock-Space.md)
 - [2026-11-27] Attention Is All You Need
 - [2026-11-26] EcoVAE
